@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gia Huy, video editor</title>
+<meta name="description" content="Portfolio và CV của Gia Huy, video editor và motion graphic cho TikTok về xe máy, xe máy điện.">
+<meta property="og:title" content="Gia Huy, video editor">
+<meta property="og:description" content="Xem video đã làm và CV.">
+<meta name="theme-color" content="#0d0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d3061d'/%3E%3Cpath d='M11 8l13 8-13 8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--do:#d3061d;--den:#111;--to:Anton,Impact,'Arial Narrow',sans-serif;--le:max(4vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--den);font:16px/1.6 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--den);outline-offset:3px}
+h2,h3.to{font-family:var(--to);font-weight:400;text-transform:uppercase;margin:0;line-height:1.35}
+h2{font-size:clamp(32px,4.6vw,60px)}
+h4{margin:0;font-size:17px;line-height:1.4}
+.khoi{max-width:1320px;margin-inline:auto}
+
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:16px var(--le)}
+nav div{display:flex;gap:24px;font-weight:600}
+nav div a{padding:10px 0;text-decoration:none}nav div a:hover{color:var(--do)}
+#cc{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+#cc li{display:grid;place-items:center;height:38px;min-width:38px;padding:0 9px;border-radius:9px;background:var(--den);color:#fff;font-weight:700;font-size:15px}
+header{position:relative;z-index:0;overflow:hidden;height:max(600px,min(100svh,68vw));margin-bottom:calc(-1*clamp(24px,3.4vw,48px));background:radial-gradient(60% 62% at 50% 62%,#5a0d17 0,#2a090e 48%,#0d0a0b 100%);color:#fff}
+header :focus-visible{outline-color:#fff}
+header nav{position:relative;z-index:2}header nav div a:hover{color:#ff8a94}
+header #cc li{background:#fff;color:var(--den)}
+.dau{padding:clamp(4px,1vw,14px) var(--le) 0}
+.chu{display:block;width:100%;height:auto;fill:#f6f1ee}
+.chan{display:flex;justify-content:space-between;gap:20px;padding-top:clamp(8px,1.2vw,18px)}
+.chan p,h1{margin:0;font:400 clamp(20px,2.7vw,40px)/1.3 var(--to);text-transform:uppercase;color:#ff5061;text-shadow:0 0 22px rgba(255,40,60,.6)}
+.chan p{text-align:right;max-width:9em}
+#canh3d{position:absolute;inset:0;z-index:1}
+#canh3d canvas{display:block;touch-action:pan-y;cursor:grab}
+#du{position:absolute;left:50%;bottom:70px;width:min(56vw,46%);max-width:420px;height:auto;border-radius:50%;transform:translateX(-50%)}
+.co3d #du{display:none}
+html:not(.hong3d):not(.co3d) #du{visibility:hidden}
+.tv{position:absolute;z-index:2;left:var(--le);right:var(--le);bottom:calc(clamp(24px,3.4vw,48px) + 16px);display:none;justify-content:space-between;gap:12px;pointer-events:none}
+.co3d .tv{display:flex}
+.tv button{pointer-events:auto;min-height:44px;padding:8px 18px;border:0;border-radius:12px;background:#fff;color:var(--den);font:600 15px/1.35 'Be Vietnam Pro',sans-serif;text-align:left;cursor:pointer}
+.tv button:last-child{flex:none;background:rgba(0,0,0,.55);color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.tv button:hover{background:var(--do);color:#fff}
+#mat{width:100%;max-width:240px;height:auto;border-radius:50%}
+.do{position:relative;background:var(--do);color:#fff;border-radius:clamp(24px,3.4vw,48px);padding:clamp(36px,4.6vw,68px) var(--le)}
+.do :focus-visible{outline-color:#fff}
+#ba{display:grid;grid-template-columns:1fr 1.18fr 1fr;align-items:end;gap:clamp(12px,2vw,28px);margin-top:28px}
+#ba button:first-child{order:1}#ba button:nth-child(3){order:2}
+.the{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.bia{position:relative;display:block;aspect-ratio:3/4;border-radius:clamp(12px,1.6vw,22px);overflow:hidden;background:#eee;transition:transform .2s}
+.the:hover .bia,.the:focus-visible .bia{transform:translateY(-8px)}
+.bia img{width:100%;height:100%;object-fit:cover}
+.bia>b{position:absolute;inset:auto 0 0;padding:14px;color:var(--den)}
+.play{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:var(--den);display:grid;place-items:center}
+.xem{display:block;font:400 clamp(34px,5vw,68px)/1.25 var(--to);margin-top:8px}
+.ten{display:block;font-weight:600;line-height:1.4;margin-top:8px}.xem+.ten{margin-top:0}
+
+#series,.nhom{padding:clamp(40px,5vw,76px) var(--le)}
+.luoi{display:grid;grid-template-columns:repeat(5,1fr);gap:26px 14px;margin-top:24px;align-items:start}.luoi .play{width:32px;height:32px;right:7px;bottom:7px}.luoi .play svg{width:11px}
+.luoi .bia{box-shadow:0 0 0 1px #ddd}.luoi .ten{font-size:15px}
+.nut{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border:0;border-radius:12px;background:var(--den);color:#fff;font:600 16px 'Be Vietnam Pro',sans-serif;text-decoration:none;cursor:pointer}
+.nut:hover{background:#fff;color:var(--den);box-shadow:inset 0 0 0 2px var(--den)}
+#series .nut,.nhom .nut{margin-top:36px}
+.luoi .xem{font-size:30px}
+.nhom p{margin:6px 0 0;max-width:60ch}
+.nhom.toi{background:var(--den);color:#fff;border-radius:clamp(24px,3.4vw,48px)}
+.toi :focus-visible{outline-color:#fff}.toi .bia{box-shadow:none!important}
+.toi .nut{background:#fff;color:var(--den)}.toi .nut:hover{background:var(--do);color:#fff;box-shadow:none}
+
+.dai{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding-block:20px}
+#noi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:44px 5vw;padding:clamp(36px,4.4vw,64px) var(--le) clamp(48px,6vw,88px)}
+#noi h3.to{font-size:30px;color:var(--do)}
+#noi .trai,#noi .phai{display:flex;flex-direction:column;gap:32px}
+#noi .trai h4{margin-top:14px}
+#noi p{margin:0}
+#so{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px 24px;border-block:3px solid var(--den);padding-block:16px}
+#so b{display:block;font:400 clamp(32px,4vw,56px)/1.25 var(--to)}
+.viec{margin-top:18px}.viec h4{font-size:19px}
+.viec ul{margin:10px 0 0;padding-left:20px}.viec li{margin-top:6px}.viec li::marker{color:var(--do)}
+
+footer{border-radius:clamp(24px,3.4vw,48px) clamp(24px,3.4vw,48px) 0 0!important}
+footer .khoi{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+footer h2{font-size:clamp(44px,8vw,112px);line-height:1.3}
+#lh{font-size:18px;font-weight:600}
+#lh>*{display:block;padding:8px 0;overflow-wrap:anywhere}
+
+dialog{border:0;padding:0;background:none;color:#fff;margin:auto;width:min(92vw,calc((100dvh - 110px)*9/16));max-width:none;max-height:none}
+dialog::backdrop{background:rgba(17,17,17,.94)}
+.hang{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}#ngoai{padding:10px 0;font-weight:600}dialog :focus-visible{outline-color:#fff}
+#dong{margin-left:auto;min-height:44px;padding:0 20px;border:0;border-radius:12px;background:#fff;color:var(--den);font:600 16px 'Be Vietnam Pro',sans-serif;cursor:pointer}
+#khung{aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;display:grid;place-items:center;text-align:center}
+#khung iframe,#khung video{width:100%;height:100%;border:0;display:block}
+#khung p{padding:24px;margin:0}
+
+@media(min-width:901px){.luoi.sau{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:900px){.luoi{grid-template-columns:repeat(3,1fr)}.luoi .the:last-child:nth-child(3n+1){display:none}}
+@media(max-width:760px){#noi{grid-template-columns:minmax(0,1fr)}#noi .phai{order:-1}}
+@media(max-width:600px){
+nav{justify-content:center}
+header{height:max(560px,min(88svh,700px))}
+#ba{grid-template-columns:1fr 1fr;align-items:start}#ba button:first-child{order:0;grid-column:1/-1}
+#ba button:first-child .xem{font-size:60px}
+#ba button:not(:first-child) .play{width:32px;height:32px;right:7px;bottom:7px}
+.luoi{grid-template-columns:1fr 1fr}.luoi .the:last-child{display:block!important}
+#so{grid-template-columns:repeat(3,1fr);gap:12px;font-size:14px;line-height:1.4}#so b{font-size:27px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{
+@page{margin:13mm}
+body{font-size:11px;line-height:1.45}header,#video,#series,#cacnhom,.dai,footer,dialog{display:none!important}
+#noi{grid-template-columns:4fr 9fr;padding:0;gap:0 24px}#noi .phai{order:0}
+#mat{width:110px}#noi h3.to{font-size:18px}#noi h4,.viec h4{font-size:12.5px}#noi .trai h4{margin-top:7px}
+#noi .trai,#noi .phai{gap:14px}#so{padding-block:6px}#so b{font-size:22px}
+.viec{margin-top:8px}.viec ul{margin-top:4px}.viec li{margin-top:2px}
+}
+@media screen{.chiin{display:none}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Chính"><ul id="cc" aria-label="Phần mềm sử dụng"></ul><div><a href="#video">Video</a><a href="#cv">CV</a><a href="#lien-he">Liên hệ</a></div></nav>
+<div class="dau">
+<svg class="chu" viewBox="0 0 1200 372" role="img" aria-label="Portfolio"><text x="0" y="368" textLength="1200" lengthAdjust="spacingAndGlyphs" font-family="Anton, Impact, sans-serif" font-size="425">PORTFOLIO</text></svg>
+<div class="chan"><h1 data-ten>Gia Huy</h1><p id="nghe"></p></div>
+</div>
+<div id="canh3d" role="img" aria-label="Chiếc TV đỏ kê trên chồng lốp xe, màn hình phát các video của Gia Huy"></div>
+<img id="du" src="anh/gia-huy.jpg" alt="" width="580" height="580">
+<div class="tv"><button id="xemtv">Xem video</button><button id="doitv">Đổi kênh</button></div>
+</header>
+<main>
+<section id="video" class="do"><div class="khoi"><h2>Nổi bật trên Mê Xe 2 Bánh</h2><div id="ba"></div></div></section>
+<section id="series"><div class="khoi"><h2>Thêm từ kênh Mê Xe 2 Bánh</h2><div class="luoi" id="luoi"></div><a class="nut" id="kenh" target="_blank" rel="noopener">Xem cả kênh TikTok</a></div></section>
+<div id="cacnhom"></div>
+<section id="cv">
+<div class="do dai"><h2>CV của Huy</h2><button class="nut" id="tai">Tải CV (PDF)</button></div>
+<div id="noi" class="khoi">
+<div class="trai">
+<div class="chiin"><h3 class="to" data-ten>Gia Huy</h3><p id="nghe2"></p></div>
+<img id="mat" alt="Gia Huy chụp cùng xe máy điện màu xanh" width="580" height="580"><div><h3 class="to">Giới thiệu</h3><p id="gt"></p></div>
+<div class="chiin"><h3 class="to">Liên hệ</h3><p id="lh2"></p></div>
+<div id="kn"><h3 class="to">Kỹ năng</h3></div>
+</div>
+<div class="phai"><div id="so"></div><div id="kng"><h3 class="to">Kinh nghiệm</h3></div><div id="hv"><h3 class="to">Học vấn</h3></div></div>
+</div>
+</section>
+</main>
+<footer id="lien-he" class="do"><div class="khoi"><h2>Cần video? Nhắn Huy</h2><div id="lh"></div></div></footer>
+<dialog id="hop" aria-label="Xem video"><div class="hang"><a id="ngoai" target="_blank" rel="noopener">Mở trên TikTok</a><button id="dong">Đóng</button></div><div id="khung"></div></dialog>
+
+<script src="noi-dung.js"></script>
+<script>
+{
+const D = NOI_DUNG, $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...con) => { const e = Object.assign(document.createElement(tag), props); e.append(...con); return e; };
+const anToan = u => /^(https?:|mailto:|tel:)/i.test(u);
+
+// Đổi link thường thành link phát được ngay trong trang
+function nhung(u) {
+  let m;
+  if (m = u.match(/tiktok\.com\/.*video\/(\d+)/)) return 'https://www.tiktok.com/player/v1/' + m[1] + '?autoplay=1&rel=0';
+  if (m = u.match(/(?:youtu\.be\/|youtube\.com\/(?:shorts\/|embed\/|watch\?(?:.*&)?v=))([\w-]{11})/)) return 'https://www.youtube-nocookie.com/embed/' + m[1] + '?autoplay=1&playsinline=1';
+  if (m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/)) return 'https://drive.google.com/file/d/' + m[1] + '/preview';
+  if (/^https:\/\/(www\.|m\.)?facebook\.com\//.test(u)) return 'https://www.facebook.com/plugins/video.php?show_text=false&href=' + encodeURIComponent(u);
+  return '';
+}
+
+function mo(v) {
+  const u = v.link.trim(), n = nhung(u);
+  if (v.moNgoai && anToan(u)) return void window.open(u, '_blank', 'noopener');
+  let noi;
+  if (!u) noi = el('p', { textContent: 'Video này sắp có.' });
+  else if (n) noi = el('iframe', { src: n, title: v.ten, allow: 'autoplay; fullscreen; encrypted-media; picture-in-picture' });
+  else if (/\.(mp4|webm)$/i.test(u)) noi = el('video', { src: u, controls: true, autoplay: true, playsInline: true });
+  else if (anToan(u)) return void window.open(u, '_blank', 'noopener');
+  else noi = el('p', { textContent: 'Không mở được video này.' });
+  $('ngoai').hidden = !/^https:\/\/(www\.)?tiktok\.com\//.test(u);
+  $('ngoai').href = $('ngoai').hidden ? '#' : u;
+  $('khung').replaceChildren(noi);
+  $('hop').showModal();
+}
+
+// Trình phát TikTok báo sẵn sàng thì cho chạy luôn
+addEventListener('message', e => {
+  const f = $('khung').querySelector('iframe');
+  if (f && e.origin === 'https://www.tiktok.com' && e.source === f.contentWindow && e.data?.type === 'onPlayerReady')
+    f.contentWindow.postMessage({ type: 'play', value: '', 'x-tiktok-player': true }, e.origin);
+});
+
+const the = v => {
+  const bia = el('span', { className: 'bia' }, v.anh ? el('img', { src: v.anh, alt: '', loading: 'lazy' }) : el('b', { textContent: v.ten }));
+  bia.insertAdjacentHTML('beforeend', '<span class="play"><svg width="16" height="18" viewBox="0 0 18 20" aria-hidden="true"><path d="M2 0L18 10L2 20Z" fill="#fff"/></svg></span>');
+  const b = el('button', { type: 'button', className: 'the', onclick: () => mo(v) }, bia);
+  if (v.xem) b.append(el('span', { className: 'xem', textContent: v.xem + ' view' }));
+  b.append(el('span', { className: 'ten', textContent: v.ten }));
+  b.setAttribute('aria-label', 'Xem video: ' + v.ten + (v.xem ? ', ' + v.xem + ' lượt xem' : ''));
+  return b;
+};
+
+document.querySelectorAll('[data-ten]').forEach(e => e.textContent = D.ten);
+$('nghe').textContent = $('nghe2').textContent = D.nghe;
+$('mat').src = $('du').src = D.anh;
+window.moVideo = mo;
+$('kenh').href = D.kenh;
+D.congCu.forEach(([n, d]) => $('cc').append(el('li', { textContent: n, title: d })));
+$('ba').append(...D.noiBat.map(the));
+$('luoi').append(...D.video.map(the));
+// Mỗi nhóm video là một mục; nhóm chưa có video thì không hiện
+D.nhom.filter(n => n.video.length).forEach((n, i) => $('cacnhom').append(
+  el('section', { className: 'nhom' + (i % 2 ? '' : ' toi') }, el('div', { className: 'khoi' },
+    el('h2', { textContent: n.ten }), el('p', { textContent: n.phu }),
+    el('div', { className: 'luoi' + (n.video.length === 6 ? ' sau' : '') }, ...n.video.map(the)),
+    n.kenh ? el('a', { className: 'nut', href: n.kenh, target: '_blank', rel: 'noopener', textContent: 'Xem cả kênh TikTok' }) : ''))));
+
+$('hop').addEventListener('close', () => $('khung').replaceChildren());
+$('dong').onclick = () => $('hop').close();
+$('hop').onclick = e => { if (e.target === $('hop')) $('hop').close(); };
+
+$('gt').textContent = D.gioiThieu;
+D.so.forEach(s => $('so').append(el('div', {}, el('b', { textContent: s.so }), s.chu)));
+D.kyNang.forEach(([a, b]) => $('kn').append(el('h4', { textContent: a }), el('p', { textContent: b })));
+const viec = c => {
+  const k = el('div', { className: 'viec' }, el('h4', { textContent: c.ten }), el('p', { textContent: c.phu }));
+  if (c.y.length) k.append(el('ul', {}, ...c.y.map(t => el('li', { textContent: t }))));
+  return k;
+};
+$('kng').append(...D.kinhNghiem.map(viec));
+$('hv').append(...D.hocVan.map(viec));
+
+$('tai').onclick = () => {
+  if (D.fileCV) el('a', { href: D.fileCV, download: '' }).click();
+  else print();
+};
+
+D.lienHe.forEach(l => {
+  $('lh2').append(l.chu, el('br'));
+  if (!anToan(l.link)) return $('lh').append(el('span', { textContent: l.chu }));
+  const a = el('a', { href: l.link, textContent: l.chu });
+  if (/^http/.test(l.link)) { a.target = '_blank'; a.rel = 'noopener'; }
+  $('lh').append(a);
+});
+}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+// Máy không chạy được 3D thì hiện ảnh chân dung thay thế
+import('./canh-3d.js').catch(e => { console.warn('Không mở được cảnh 3D:', e); document.documentElement.classList.add('hong3d'); });
+</script>
+</body>
+</html>
